@@ -1,2 +1,6 @@
 # Programmierspache
-* Python
+* Python 
+  * alpaca-py 
+  * pybroker
+  * pandas
+  * backtrader
